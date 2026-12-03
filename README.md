@@ -105,7 +105,7 @@ These calculated fields were subsequently used in PivotTables, PivotCharts, and 
 
 
 
-<img width="752" height="97" alt="Screenshot 2026-09-19 204614" src="https://github.com/user-attachments/assets/b31fe342-2fc1-41ec-a994-75cfb6fd496c" />
+<img width="455" height="63" alt="Screenshot 2026-12-03 140136" src="https://github.com/user-attachments/assets/dc8164e1-68ee-4ff6-a47a-a990578f187e" />
 
 
 Revenue: ₹593M

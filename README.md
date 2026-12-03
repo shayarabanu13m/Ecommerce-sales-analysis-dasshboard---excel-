@@ -1,7 +1,8 @@
 # 📊 E-Commerce Sales Analysis & Interactive Dashboard — Excel
 
 
-<img width="842" height="480" alt="Screenshot 2026-09-19 191330" src="https://github.com/user-attachments/assets/c390bfd2-6d3a-4ed4-87d6-55fc4aba3e52" />
+<img width="890" height="517" alt="Screenshot 2026-12-03 134008" src="https://github.com/user-attachments/assets/6b259729-0961-4da6-ac61-0c9193158138" />
+
 
 
 
@@ -172,7 +173,8 @@ Insight: The highest monthly growth was 15% in October, while the largest declin
 
 
 
-<img width="456" height="314" alt="Screenshot 2026-09-19 204659" src="https://github.com/user-attachments/assets/c4d78c63-d0ba-420f-9f25-fc6305b95753" />
+<img width="575" height="399" alt="Screenshot 2026-12-03 131558" src="https://github.com/user-attachments/assets/7d13a80b-3460-4b1d-8820-8b87c37a0932" />
+
 
 
 

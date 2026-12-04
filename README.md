@@ -21,7 +21,7 @@ This project is an end-to-end **E-Commerce Sales Analysis and Interactive Dashbo
 
 The project transforms raw transactional sales data into a structured and interactive dashboard using **data preparation, calculated columns, Excel formulas, PivotTables, PivotCharts, KPIs, slicers, and a timeline**.
 
-The analysis focuses on **revenue, quantity sold, orders, revenue growth, customer value, product categories, cities, regions, and time-based sales performance**.
+The analysis focuses on **revenue, quantity sold, orders, revenue growth, customer value, product categories, cities, regions, and time-based sales performance & consumer behavior **.
 
 ---
 

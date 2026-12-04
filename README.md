@@ -1,4 +1,4 @@
-# 📊 -Commerce Sales Analysis & Interactive Dashboard (Excel & EDA)
+# 📊 E-Commerce Sales Analysis & Interactive Dashboard (Excel & EDA)
 
 
 <img width="890" height="517" alt="Screenshot 2026-12-03 134008" src="https://github.com/user-attachments/assets/6b259729-0961-4da6-ac61-0c9193158138" />
